@@ -17,13 +17,22 @@ Bitte installiere es dir von https://www.python.org/
 Sollte es dann immer noch nicht gehen, melde dich im Discord Support.
 
 
-# module Toml not found
+# ModuleNotFoundError: No module named 'wget'
+
+Das Python Modul Wget konnte nicht gefunden werden.
+
+Bitte gebe in die Eingabeaufforderung ein: `pip install wget`
+
+Falls dies nicht geht, melde dich bitte im Discord Support
+
+
+# ModuleNotFoundError: No module named 'toml'
 
 Das Python Modul Toml konnte nicht gefunden werden.
 
 Bitte gebe in die Eingabeaufforderung ein: `pip install toml`
 
-Falls dies nicht geht, melde dich bitte im DFiscord Support
+Falls dies nicht geht, melde dich bitte im Discord Support
 
 
 # Das Programm startet nicht?
