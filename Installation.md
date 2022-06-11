@@ -2,7 +2,7 @@ Installation:
 
 Zum Installieren, lade dir den neuste Release runter.
 
-Danach Öffnest du die Eingabeeinforderung.
+Danach Öffnest du die Eingabe-Auforderung.
 
 Dort gibst du ein:
 `pip install toml`
@@ -10,4 +10,4 @@ Dort gibst du ein:
 Anschließend gibst du ein:
 `pip install wget`
 
-Danach führst du die `startPython.bat` aus.
+Danach führst du die `start.bat` aus.
